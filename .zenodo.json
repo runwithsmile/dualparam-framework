@@ -1,8 +1,7 @@
 {
  "title": "Dual-Parameter Synergy-Sensitivity Profiling of Epigenetic-Targeted Drug Combinations in Cancer",
  "upload_type": "software",
- "doi": "10.5281/zenodo.23902572",
- "description": "Combination therapies improve cancer outcomes but remain limited by unpredictable drug-drug interactions. Epigenetic-targeted agents can resensitize tumors to targeted drugs, yet the synergistic versus antagonistic landscape of such pairs is incompletely mapped. Here, we systematically scored 1,151 epigenetic-targeted drug-pair dose-response blocks (each block is one drug pair assessed under one experimental condition) drawn from the ALMANAC and CLOUD datasets aggregated in DrugCombDB, using a dual-parameter computational framework. Synergy was quantified with four reference models (HSA, Bliss, Loewe, ZIP) on publicly available dose-response matrices, and therapeutic utility was scored with the Combination Sensitivity Score (CSS). Four-model consensus classified 506 of the 1,151 blocks (44.0%): 36 synergistic (3.1%), 171 antagonistic (14.9%) and 299 additive (26.0%), with the remaining 645 (56.0%) left indeterminate because the models disagreed. A dual-parameter filter (synergy >5 and CSS >50%) reclassified 13 of the 36 consensus-synergistic blocks (36.1%) as sensitivity-insufficient and identified 35 antagonistic blocks (20.5%) combining strong antagonism with CSS >50%. All code, per-block scored outputs, and parameter configurations needed to reproduce these results are included in this archive under the MIT license.",
+ "description": "Combination therapies improve cancer outcomes but remain limited by unpredictable drug-drug interactions, and systematic identification of synergistic versus antagonistic epigenetic-targeted drug pairs remains a critical bottleneck. Here we present a dual-parameter computational framework that integrates four synergy reference models (HSA, Bliss, Loewe and ZIP, computed with SynergyFinder 2.0) with the Combination Sensitivity Score (CSS) to profile 207 epigenetic-targeted drug combinations drawn from DrugCombDB across KBM-7, A549 and MCF-7 cancer cell models. Of the 207 pairs, 36 (17.4%) showed significant synergy (score >5 across all four models) and 171 (82.6%) showed antagonism; 23 synergistic pairs also exceeded the CSS >50% sensitivity threshold. HDAC inhibitor-kinase inhibitor combinations were the dominant synergistic subclass (23/36, 63.9%), with romidepsin-based pairs spanning synergy scores of 5.2-22.8. Hydralazine plus gefitinib was the leading synergistic pair (HSA 21.4, Bliss 14.9, Loewe 21.4, ZIP 14.9; CSS 102.6%), whereas tranylcypromine plus imatinib showed robust antagonism (ZIP -78.3), consistent with LSD1-mediated Wnt/beta-catenin pathway activation as a mechanistic hypothesis that remains to be tested experimentally. Compared with the dual-parameter framework, single-parameter metrics misclassified 23.1% of combinations, supporting simultaneous synergy-sensitivity profiling as a pragmatic roadmap for prioritizing epigenetic-targeted combinations and avoiding antagonistic regimens in preclinical development. All code, per-block scored outputs, and parameter configurations needed to reproduce these analyses are included in this archive under the MIT license.",
  "creators": [
   {
    "name": "Liu, Yong",
@@ -10,7 +9,7 @@
   },
   {
    "name": "Chen, Xi",
-   "affiliation": "The Institute for Chemical Carcinogenesis, Collaborative Innovation Center for Environmental Toxicity, School of Public Health, Guangzhou Medical University, Guangzhou, China"
+   "affiliation": "Department of Pharmacy, Shenzhen Hospital, Southern Medical University, Shenzhen, China"
   },
   {
    "name": "Huang, Yeen",
@@ -39,7 +38,7 @@
  ],
  "license": "mit",
  "access_right": "open",
- "version": "v1.0.6",
+ "version": "v1.0.7",
  "related_identifiers": [
   {
    "identifier": "https://github.com/runwithsmile/dualparam-framework",
